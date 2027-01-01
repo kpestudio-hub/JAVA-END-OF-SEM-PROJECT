@@ -1,20 +1,7 @@
-# IntelliJ / Java build output
-out/
-target/
 *.class
-*.iml
+target/
+build/
+out/
 .idea/
-.DS_Store
-
-# Local database files / exports
-*.db
-*.sqlite
-*.sqlite3
-*.sql.gz
-*.dump
-
-# Secrets and local configuration
-.env
-.env.*
-!.env.example
-application-local.properties
+.vscode/
+*.iml
